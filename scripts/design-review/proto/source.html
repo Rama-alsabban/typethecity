@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Source page (proto) · Barcelona Typography Lab</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;400;500&display=swap">
+  <link rel="stylesheet" href="/css/lab.css">
+  <link rel="stylesheet" href="/proto/proto.css">
+  <script type="module" src="/proto/source.js"></script>
+</head>
+<body class="proto proto-source">
+  <header class="bar">
+    <a class="mark" href="/#/">BCN TYPE LAB</a>
+    <nav aria-label="Modes">
+      <a href="/#/archive" aria-current="page">Archive</a>
+      <a href="/#/map">Map</a>
+      <a href="/#/make">Make</a>
+    </nav>
+  </header>
+  <svg class="duo-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="duo-ink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncR type="linear" slope="1.18" intercept="-0.09"/><feFuncG type="linear" slope="1.18" intercept="-0.09"/><feFuncB type="linear" slope="1.18" intercept="-0.09"/></feComponentTransfer>
+      <feComponentTransfer><feFuncR type="table" tableValues="0.0667 0.945"/><feFuncG type="table" tableValues="0.0667 0.933"/><feFuncB type="table" tableValues="0.0667 0.902"/></feComponentTransfer>
+    </filter>
+    <filter id="duo-blue" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncR type="linear" slope="1.18" intercept="-0.09"/><feFuncG type="linear" slope="1.18" intercept="-0.09"/><feFuncB type="linear" slope="1.18" intercept="-0.09"/></feComponentTransfer>
+      <feComponentTransfer><feFuncR type="table" tableValues="0.1216 0.945"/><feFuncG type="table" tableValues="0.247 0.933"/><feFuncB type="table" tableValues="0.749 0.902"/></feComponentTransfer>
+    </filter>
+  </svg>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast" popover="manual" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "milk-front",
+  "photo": "photos/bebida-de-cgzs58.jpg",
+  "box": [
+   400,
+   400,
+   1820,
+   1000
+  ],
+  "shape": "quad",
+  "turn": 1
+ },
+ {
+  "id": "card-front",
+  "photo": "photos/t-mobilitat-r7gxpu.jpg",
+  "box": [
+   780,
+   90,
+   1720,
+   1000
+  ],
+  "shape": "quad",
+  "turn": 1
+ },
+ {
+  "id": "rice-front",
+  "photo": "photos/arroz-c67uad.jpg",
+  "box": [
+   380,
+   590,
+   1660,
+   1190
+  ],
+  "shape": "quad",
+  "turn": 1
+ },
+ {
+  "id": "sardines-front",
+  "photo": "photos/sardinhas-kctuqh.jpg",
+  "box": [
+   100,
+   1080,
+   610,
+   1380
+  ],
+  "shape": "quad",
+  "turn": 2
+ },
+ {
+  "id": "cockles-lid",
+  "photo": "photos/berberechos-yyh2a7.jpg",
+  "box": [
+   680,
+   20,
+   1510,
+   690
+  ],
+  "shape": "round",
+  "turn": 3
+ },
+ {
+  "id": "glovo-front",
+  "photo": "photos/glovo-wivdz3.jpg",
+  "box": [
+   0,
+   0,
+   1780,
+   1500
+  ],
+  "shape": "quad",
+  "turn": 1
+ }
+]

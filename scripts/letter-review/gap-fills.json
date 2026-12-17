@@ -1,0 +1,26 @@
+[
+ {
+  "id": "Ru_cerveceria-beer-bar_4",
+  "src": "cerveceria-beer-bar",
+  "pos": 15,
+  "read": "CERVECERÍA",
+  "box": [
+   1354,
+   1044,
+   35,
+   49
+  ]
+ },
+ {
+  "id": "Íu_cerveceria-beer-bar_1",
+  "src": "cerveceria-beer-bar",
+  "pos": 16,
+  "read": "CERVECERÍA",
+  "box": [
+   1387,
+   1026,
+   16,
+   61
+  ]
+ }
+]

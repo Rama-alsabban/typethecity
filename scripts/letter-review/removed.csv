@@ -1,0 +1,273 @@
+id,label,source,reason,note
+4u_d-manuel-vidri_1,4,d-manuel-vidri,fragment,partial 4
+7u_sardinhas_1,7,sardinhas,fragment,broken 7
+Al_nadal-al-porort_1,a,nadal-al-porort,fragment,curved stroke
+Au_baryaur_1,A,baryaur,fragment,"A with filled counter, ragged base"
+Bu_mistral_1,B,mistral,fragment,curve piece
+Cl_access_1,c,access,fragment,curved stroke
+Cl_access_2,c,access,fragment,curved stroke
+Cl_access_3,c,access,fragment,curved stroke
+Cu_arroz_3,C,arroz,fragment,"bracket-like bar, not C"
+Cu_arroz_4,C,arroz,fragment,"rounded bar, does not read as C"
+Dl_d-manuel-vidri_1,d,d-manuel-vidri,fragment,"narrow sliver, not d"
+Dl_d-manuel-vidri_2,d,d-manuel-vidri,fragment,"thin slotted sliver, not d"
+Du_al-tour-since-1987_1,D,al-tour-since-1987,fragment,"narrow blob, D unreadable"
+El_g-v-corts-catalanes_3,e,g-v-corts-catalanes,fragment,piece
+Eu_al-cor-hvmil-la-pav-semp_11,E,al-cor-hvmil-la-pav-semp,fragment,distorted broken E
+Eu_bajo-digno_1,E,bajo-digno,fragment,"bracket shape, E arms missing"
+Eu_barcelona-2_3,E,barcelona-2,fragment,broken E
+Eu_busca-elcaganer_2,E,busca-elcaganer,fragment,vertical bar with bumps
+Eu_busca-elcaganer_3,E,busca-elcaganer,fragment,thin broken E-like stroke
+Eu_eat_1,E,eat,fragment,E with broken top arm
+Hu_al-cor-hvmil-la-pav-semp_1,H,al-cor-hvmil-la-pav-semp,fragment,"single stem, reads as I not H"
+Il_sardinhas_3,i,sardinhas,fragment,thin stroke
+Ju_al-tour-since-1987_1,J,al-tour-since-1987,fragment,thin stroke
+Lu_flors-chelo_2,L,flors-chelo,fragment,partial top of L/P
+Ml_elreyfelipe_2,m,elreyfelipe,fragment,horizontal stroke
+Mu_amor_9,M,amor,fragment,slash
+Mu_area-de-barcelona_1,M,area-de-barcelona,fragment,"tapered spike, not M"
+Mu_barcelona_1,M,barcelona,fragment,"single diagonal stroke, not M"
+Mu_das-naturbild_2,M,das-naturbild,fragment,"partial M, reads as N"
+Mu_los-domingos_1,M,los-domingos,fragment,"bar only, not M"
+Mu_los-domingos_2,M,los-domingos,fragment,"bar with blob, not M"
+Mu_mas_3,M,mas,fragment,thin squiggle
+Nu_favor_1,N,favor,fragment,broken speckled N
+Nu_fes-te-amic_1,N,fes-te-amic,fragment,"solid triangle piece, not N"
+Nu_generes-de-punt_1,N,generes-de-punt,fragment,partial thin N
+Ol_d-manuel-vidri_3,o,d-manuel-vidri,fragment,"thin sliver with slot, not o"
+Ol_nadal-al-porort_1,o,nadal-al-porort,fragment,diagonal stroke
+Ql_el-trobem-a-les-rajoles_1,q,el-trobem-a-les-rajoles,fragment,q/g with broken descender
+Rl_access_1,r,access,fragment,"stem only, not r"
+Rl_access_2,r,access,fragment,"stem only, not r"
+Rl_designed_2,r,designed,fragment,crescent
+Rl_elreyfelipe_1,r,elreyfelipe,fragment,"bar only, not r"
+Rl_g-v-corts-catalanes_3,r,g-v-corts-catalanes,fragment,single slant stroke
+Sl_access_1,s,access,fragment,curved stroke
+Sl_access_2,s,access,fragment,curved stroke
+Sl_das-naturbild_1,s,das-naturbild,fragment,drop-shaped partial s
+Su_al-cor-hvmil-la-pav-semp_1,S,al-cor-hvmil-la-pav-semp,fragment,partial curve of S
+Su_al-cor-hvmil-la-pav-semp_4,S,al-cor-hvmil-la-pav-semp,fragment,"single curve, not full S"
+Su_busca-elcaganer_2,S,busca-elcaganer,fragment,reads as ( only
+Tl_access_1,t,access,fragment,"stem only, not t"
+Tl_bicarbonatado-sodicas-va_3,t,bicarbonatado-sodicas-va,fragment,"stem only, no t crossbar"
+Tl_bicarbonatado-sodicas-va_7,t,bicarbonatado-sodicas-va,fragment,"thin stroke, t crossbar missing"
+Tl_epica-remontada_1,t,epica-remontada,fragment,"stem with knob, no crossbar"
+Tl_rispetta_1,t,rispetta,fragment,single stroke
+Tu_al-tour-since-1987_3,T,al-tour-since-1987,fragment,"stroke, no T bar"
+Tu_elreyfelipe_4,T,elreyfelipe,fragment,slanted stroke
+Tu_elreyfelipe_5,T,elreyfelipe,fragment,"slanted stroke, no T bar"
+Tu_ihave_1,T,ihave,fragment,"pieces, not T"
+Uu_elreyfelipe_2,U,elreyfelipe,fragment,"broken strokes, not U"
+Vl_access_1,v,access,fragment,single stroke
+Vu_amor_4,V,amor,fragment,stroke piece
+Vu_d-manuel-vidri_2,V,d-manuel-vidri,fragment,"half stroke, not full V"
+Wu_a-cloud-s-day_1,W,a-cloud-s-day,fragment,stroke piece
+Wu_das-naturbild_1,W,das-naturbild,fragment,"thin stroke, not a W"
+0u_sardinhas_1,0,sardinhas,wrong-char,"thin C/e curve, not 0"
+Al_elreyfelipe_1,a,elreyfelipe,wrong-char,o
+Au_cabana_1,A,cabana,wrong-char,triangle symbol with base bar
+Cl_exercicis-d-escultura_3,c,exercicis-d-escultura,wrong-char,G
+Cl_exercicis-d-escultura_4,c,exercicis-d-escultura,wrong-char,G
+Cu_amor_4,C,amor,wrong-char,"is an E, not C"
+Du_baguette_2,D,baguette,wrong-char,"reads as y/yen shape, not D"
+Eu_amor_2,E,amor,wrong-char,"is an L, not E"
+Eu_bajo-digno_2,E,bajo-digno,wrong-char,"reads as F, not E"
+Eu_coppola_1,E,coppola,wrong-char,"plain bar, not E"
+Eu_das-naturbild_5,E,das-naturbild,wrong-char,"italic F, no bottom bar"
+Eu_industrialsiturismes_1,E,industrialsiturismes,wrong-char,"S, not E"
+Eu_mistral_1,E,mistral,wrong-char,reads as F
+Eu_tallarines-fritos-pollo7_11,E,tallarines-fritos-pollo7,wrong-char,"C, not E"
+Eu_tallarines-fritos-pollo7_12,E,tallarines-fritos-pollo7,wrong-char,"C, not E"
+Eu_tallarines-fritos-pollo7_2,E,tallarines-fritos-pollo7,wrong-char,C
+Eu_tallarines-fritos-pollo7_3,E,tallarines-fritos-pollo7,wrong-char,"C, not E"
+Eu_tallarines-fritos-pollo7_4,E,tallarines-fritos-pollo7,wrong-char,C
+Eu_tallarines-fritos-pollo7_5,E,tallarines-fritos-pollo7,wrong-char,"C, not E"
+Eu_tallarines-fritos-pollo7_6,E,tallarines-fritos-pollo7,wrong-char,"C, not E"
+Eu_trabajo-dig_1,E,trabajo-dig,wrong-char,F-like piece
+Fu_arroyabe_1,F,arroyabe,wrong-char,"stem with top hook, no middle bar"
+Gu_glovo_2,G,glovo,wrong-char,"lone slash, not G"
+Hu_baguette_1,H,baguette,wrong-char,"reads as 4, not H"
+Il_munoz_1,i,munoz,wrong-char,"swirl, not i"
+Il_rispetta_1,i,rispetta,wrong-char,"script l loop, not i"
+Iu_industrialsiturismes_2,I,industrialsiturismes,wrong-char,"S, not I"
+Ll_al-tour-since-1987_1,l,al-tour-since-1987,wrong-char,is a ( bracket
+Lu_das-naturbild_1,L,das-naturbild,wrong-char,"serif I, no L foot"
+Lu_mas_1,L,mas,wrong-char,"slash /, not L"
+Ml_fes-te-amic_6,m,fes-te-amic,wrong-char,n not m
+Mu_das-naturbild_3,M,das-naturbild,wrong-char,"single bar, not M"
+Mu_mfh_1,M,mfh,wrong-char,"H, not M"
+Mu_mistral-2_1,M,mistral-2,wrong-char,lowercase m
+Mu_mistral_1,M,mistral,wrong-char,lowercase m
+Mu_souvenirs-rama_1,M,souvenirs-rama,wrong-char,"V, not M"
+Nl_arroz_1,n,arroz,wrong-char,comma/9 shape
+Nl_atiram-hotels_1,n,atiram-hotels,wrong-char,not n
+Nl_das-naturbild_1,n,das-naturbild,wrong-char,"reads as u, not n"
+Nu_lapizzadelborn_1,N,lapizzadelborn,wrong-char,lowercase n
+Ou_ihave_1,O,ihave,wrong-char,outlined W
+Ou_ihave_2,O,ihave,wrong-char,outlined M
+Pl_granier_1,p,granier,wrong-char,script wa
+Pl_rispetta_1,p,rispetta,wrong-char,"script e/l, not p"
+Rl_atiram-hotels_1,r,atiram-hotels,wrong-char,"curved l shape, not r"
+Ru_coppola_1,R,coppola,wrong-char,"reads as D, not R"
+Su_tes_1,S,tes,wrong-char,"L-like shape, not S"
+Tl_exercicis-d-escultura_2,t,exercicis-d-escultura,wrong-char,"l with tail, no crossbar"
+Tl_exercicis-d-escultura_3,t,exercicis-d-escultura,wrong-char,"l with tail, no crossbar"
+Tl_fontilles_2,t,fontilles,wrong-char,h
+Tu_area-de-barcelona_1,T,area-de-barcelona,wrong-char,"reads as Г/r, not T"
+Tu_elreyfelipe_6,T,elreyfelipe,wrong-char,reads as U/V
+Tu_paradiso_1,T,paradiso,wrong-char,"narrow A, not T"
+Tu_t-mobilitat_1,T,t-mobilitat,wrong-char,"reads as r / Gamma, not T"
+Tu_tallarines-fritos-pollo7_5,T,tallarines-fritos-pollo7,wrong-char,"vertical bar, not T"
+Ul_inseparable-from-the-anx_1,u,inseparable-from-the-anx,wrong-char,"reads as w/ш, not u"
+Uu_ronda-de-sant-pere_2,U,ronda-de-sant-pere,wrong-char,J not U
+Vl_g-v-corts-catalanes_1,v,g-v-corts-catalanes,wrong-char,"vertical stroke, reads as i/l not v"
+Zu_marcilla_4,Z,marcilla,wrong-char,7
+5u_sardinhas_1,5,sardinhas,noise,flat blob
+Al_paellos_1,a,paellos,noise,texture blob
+Al_renoir_1,a,renoir,noise,not a
+Au_eat_1,A,eat,noise,broken textured A
+Au_eres-mi-oasis-lo-juro-po_2,A,eres-mi-oasis-lo-juro-po,noise,sideways A shape
+Au_eres-mi-oasis-lo-juro-po_3,A,eres-mi-oasis-lo-juro-po,noise,"scribble, does not read as A"
+Bu_eres-mi-oasis-lo-juro-po_1,B,eres-mi-oasis-lo-juro-po,noise,"sideways shape, does not read as B"
+Bu_eres-mi-oasis-lo-juro-po_2,B,eres-mi-oasis-lo-juro-po,noise,sideways B shape
+Bu_mistral-2_1,B,mistral-2,noise,striped blob
+Cl_a-cloud-s-day_1,c,a-cloud-s-day,noise,blob
+Cu_access_1,C,access,noise,texture
+Cu_busca-elcaganer_1,C,busca-elcaganer,noise,"irregular scribble, not C"
+Cu_flors-chelo_1,C,flors-chelo,noise,"irregular blob, not C"
+Du_mistral-2_1,D,mistral-2,noise,streaky blob
+El_los-domingos_1,e,los-domingos,noise,blob
+El_paellos_1,e,paellos,noise,scribble
+Eu_cerveceria-beer-bar_8,E,cerveceria-beer-bar,noise,blob
+Eu_eres-mi-oasis-lo-juro-po_10,E,eres-mi-oasis-lo-juro-po,noise,not E
+Eu_eres-mi-oasis-lo-juro-po_3,E,eres-mi-oasis-lo-juro-po,noise,rotated E reads as Ш
+Eu_fontilles_1,E,fontilles,noise,"squiggle, not E"
+Gu_bajo-digno_1,G,bajo-digno,noise,triangle
+Gu_mistral_1,G,mistral,noise,"smeared blob, not G"
+Hl_a-cloud-s-day_1,h,a-cloud-s-day,noise,blob
+Hl_every-day_1,h,every-day,noise,merged blob
+Hu_eres-mi-oasis-lo-juro-po_1,H,eres-mi-oasis-lo-juro-po,noise,"cross shape, not H"
+Il_sardinhas_4,i,sardinhas,noise,scribble
+Iu_casa-provincial-de-carid_1,I,casa-provincial-de-carid,noise,Y-like blob
+Ku_eres-mi-oasis-lo-juro-po_2,K,eres-mi-oasis-lo-juro-po,noise,blob
+Ll_paellos_1,l,paellos,noise,texture blob
+Ll_paellos_2,l,paellos,noise,texture blob
+Ll_paellos_3,l,paellos,noise,texture blob
+Ll_paellos_4,l,paellos,noise,streak
+Lu_cafeslc_1,L,cafeslc,noise,"slanted strokes, not L"
+Lu_eres-mi-oasis-lo-juro-po_5,L,eres-mi-oasis-lo-juro-po,noise,not L
+Lu_every-day_1,L,every-day,noise,textured blob
+Lu_flors-chelo_1,L,flors-chelo,noise,"block, not L"
+Mu_barcelona-2_4,M,barcelona-2,noise,squiggles
+Mu_torrons_1,M,torrons,noise,"swirly blob, not M"
+Nu_coppola_1,N,coppola,noise,"splash, not N"
+Nu_mfh_1,N,mfh,noise,"tilde-like blob, not N"
+Nu_parc-del-centre_2,N,parc-del-centre,noise,triangular blob
+Ou_mas-2_2,O,mas-2,noise,10-like blob
+Pu_mistral-2_1,P,mistral-2,noise,streaky blob
+Pu_paellos_1,P,paellos,noise,blob
+Pu_paellos_2,P,paellos,noise,blob
+Qu_mistral-2_1,Q,mistral-2,noise,streaky blob
+Rl_barcelona_2,r,barcelona,noise,"blob, does not read as r"
+Ru_barcelona-2_3,R,barcelona-2,noise,bar with holes
+Ru_baryaur_1,R,baryaur,noise,diagonal blob
+Ru_casa-provincial-de-carid_1,R,casa-provincial-de-carid,noise,"blob, not R"
+Ru_mistral-2_2,R,mistral-2,noise,streaky blob
+Su_busca-elcaganer_1,S,busca-elcaganer,noise,not S
+Tl_al-tour-since-1987_1,t,al-tour-since-1987,noise,block and triangle
+Tu_analati-anidod_1,T,analati-anidod,noise,"irregular blob, does not read as T"
+Vu_amor_5,V,amor,noise,"solid spike/triangle, not V"
+Yu_arroyabe_7,Y,arroyabe,noise,Y-ish with junk below
+Ñu_cerveceria-beer-bar_1,Ñ,cerveceria-beer-bar,noise,solid triangle
+3u_souvenirs-rama_1,3,souvenirs-rama,merged,3 fused with blob at top
+Al_cerveceria-beer-bar_2,a,cerveceria-beer-bar,merged,a fused with shadow stroke
+Au_amor_1,A,amor,merged,fused with texture
+Au_arroyabe_15,A,arroyabe,merged,circled A
+Au_arroyabe_16,A,arroyabe,merged,circled A
+Au_arroyabe_17,A,arroyabe,merged,circled A
+Au_arroyabe_18,A,arroyabe,merged,circled A
+Au_arroyabe_19,A,arroyabe,merged,circled A
+Au_exercicis-d-escultura_1,A,exercicis-d-escultura,merged,A fused with shape at left
+Au_lapizzadelborn_3,A,lapizzadelborn,merged,A fused with neighbouring stroke
+Au_sardinhas_16,A,sardinhas,merged,circled A
+Bl_arroyabe_1,b,arroyabe,merged,be
+Bu_flors-chelo_1,B,flors-chelo,merged,B fused with top bar
+Cu_contaminacion_4,C,contaminacion,merged,C with slash
+Dl_designed_4,d,designed,merged,d with apostrophe
+Dl_exercicis-d-escultura_1,d,exercicis-d-escultura,merged,d with mark
+Dl_granier_1,d,granier,merged,de
+Du_industrialsiturismes_2,D,industrialsiturismes,merged,D and R
+El_renoir_2,e,renoir,merged,e fused with vertical stroke
+Eu_parc-del-centre_1,E,parc-del-centre,merged,E over c
+Eu_ronda-de-sant-pere_8,E,ronda-de-sant-pere,merged,E with extra shape below
+Eu_sanatorio-de-fontilles_2,E,sanatorio-de-fontilles,merged,E in frame
+Fl_inseparable-from-the-anx_14,f,inseparable-from-the-anx,merged,"fi ligature, f fused with i"
+Gu_g-v-corts-catalanes_1,G,g-v-corts-catalanes,merged,G with scribble below
+Il_barcelona_1,i,barcelona,merged,e over i
+Il_barcelona_2,i,barcelona,merged,r stacked on i
+Il_cerveceria-beer-bar_1,i,cerveceria-beer-bar,merged,i with offset shadow line
+Iu_paradiso_3,I,paradiso,merged,"two strokes under bar, IT/П"
+Lu_bicarbonatado-sodicas-va_4,L,bicarbonatado-sodicas-va,merged,L fused with neighbouring shape
+Lu_cerveceria-beer-bar_1,L,cerveceria-beer-bar,merged,L fused with outline shadow
+Ml_cerveceria-beer-bar_1,m,cerveceria-beer-bar,merged,m with text below
+Mu_eres-mi-oasis-lo-juro-po_1,M,eres-mi-oasis-lo-juro-po,merged,M with extra squiggle attached
+Mu_put-your-goggles-on_2,M,put-your-goggles-on,merged,M fused with figure at left
+Nl_marcilla_1,n,marcilla,merged,n with stroke
+Ol_armacia_1,o,armacia,merged,o fused with r
+Ou_bajo-digno_3,O,bajo-digno,merged,Q with neighbours
+Ou_favor_3,O,favor,merged,O with bar
+Pu_el-trobem-a-les-rajoles_1,P,el-trobem-a-les-rajoles,merged,P with comma
+Pu_ronda-de-sant-pere_7,P,ronda-de-sant-pere,merged,P fused with block at right
+Rl_cerveceria-beer-bar_1,r,cerveceria-beer-bar,merged,r fused with outline shadow
+Su_d-manuel-vidri_1,S,d-manuel-vidri,merged,S fused with underline stroke
+Su_eres-mi-oasis-lo-juro-po_6,S,eres-mi-oasis-lo-juro-po,merged,S fused with vertical bar
+Su_favor_2,S,favor,merged,AS
+Su_sufestes_2,S,sufestes,merged,S with shape inside
+Tl_cerveceria-beer-bar_1,t,cerveceria-beer-bar,merged,t fused with outline shadow
+Uu_every-day_1,U,every-day,merged,U with blob fused on top
+Ñl_arroz_1,ñ,arroz,merged,a over n
+0u_arroyabe_5,0,arroyabe,outline,irregular thin contour
+0u_tallarines-fritos-pollo7_4,0,tallarines-fritos-pollo7,outline,thin spiral
+2u_baguette_1,2,baguette,outline,thin 2
+3u_baguette_1,3,baguette,outline,thin 3
+6u_tallarines-fritos-pollo7_2,6,tallarines-fritos-pollo7,outline,thin 6
+8u_tallarines-fritos-pollo7_6,8,tallarines-fritos-pollo7,outline,thin 8
+Bl_bicarbonatado-sodicas-va_3,b,bicarbonatado-sodicas-va,outline,thin b
+Bu_trabajo-dig_2,B,trabajo-dig,outline,thin ring
+Dl_bicarbonatado-sodicas-va_12,d,bicarbonatado-sodicas-va,outline,thin d
+Dl_bicarbonatado-sodicas-va_13,d,bicarbonatado-sodicas-va,outline,thin d
+Dl_nadal-al-porort_1,d,nadal-al-porort,outline,thin crescent
+Du_barcelona-2_4,D,barcelona-2,outline,thin contour narrow D
+Du_d-manuel-vidri_6,D,d-manuel-vidri,outline,thin contour D
+Du_generes-de-punt_2,D,generes-de-punt,outline,hollow D
+Du_sanatorio-de-fontilles_1,D,sanatorio-de-fontilles,outline,double-line contour D
+Du_trabajo-dig_1,D,trabajo-dig,outline,double-line D
+El_bicarbonatado-sodicas-va_1,e,bicarbonatado-sodicas-va,outline,thin e
+El_fes-te-amic_4,e,fes-te-amic,outline,thin e
+Eu_63-latorre_1,E,63-latorre,outline,hollow E
+Eu_generes-de-punt_1,E,generes-de-punt,outline,outlined F-like
+Eu_generes-de-punt_2,E,generes-de-punt,outline,hollow E
+Eu_generes-de-punt_3,E,generes-de-punt,outline,hollow E
+Il_atiram-hotels_3,i,atiram-hotels,outline,thin paren
+Ll_munoz_1,l,munoz,outline,thin bar outline
+Lu_sanatorio-de-fontilles_1,L,sanatorio-de-fontilles,outline,double-line contour L
+Lu_sanatorio-de-fontilles_2,L,sanatorio-de-fontilles,outline,double-line contour L
+Nu_63-latorre_1,N,63-latorre,outline,hollow N
+Nu_generes-de-punt_2,N,generes-de-punt,outline,hollow N
+Ol_atiram-hotels_1,o,atiram-hotels,outline,thin diamond ring
+Ou_al-tour-since-1987_2,O,al-tour-since-1987,outline,thin ring 0
+Ou_eres-mi-oasis-lo-juro-po_6,O,eres-mi-oasis-lo-juro-po,outline,thin 3-shape
+Ou_trabajo-dig_1,O,trabajo-dig,outline,thin Q-like
+Pu_generes-de-punt_1,P,generes-de-punt,outline,hollow P
+Rl_munoz_1,r,munoz,outline,thin r
+Rl_sardinhas_2,r,sardinhas,outline,hairline curved stroke
+Ul_munoz_2,u,munoz,outline,thin U
+Uu_generes-de-punt_1,U,generes-de-punt,outline,hollow U
+8u_untitled-3_1,8,untitled-3,block,blob with two holes
+Au_marcilla_14,A,marcilla,block,solid block
+Bu_laboratorio-de-radiactiv_1,B,laboratorio-de-radiactiv,block,solid block
+Cu_cerveceria-beer-bar_4,C,cerveceria-beer-bar,block,C as hole in block
+Il_every-day_1,i,every-day,block,solid blob
+Pu_a-pupilaje3503017_1,P,a-pupilaje3503017,block,P as hole in solid panel
+Ru_sardinhas_7,R,sardinhas,block,solid with holes
+Vu_marcilla_2,V,marcilla,block,solid block

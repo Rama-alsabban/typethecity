@@ -1,0 +1,26 @@
+node_modules/
+.wrangler/
+.tools/
+.dev.vars
+.DS_Store
+
+# original photos (some are private) and generated working files: never pushed
+data/
+recognize-letter/.venv/
+recognize-letter/output/
+recognize-letter/output-vision-sam/
+recognize-letter/.pytest_cache/
+__pycache__/
+scripts/.import-state.json
+scripts/letter-review/removed-sources-*/
+scripts/letter-review/replaced-photos-*/
+scripts/letter-review/gap-review/
+scripts/letter-review/*.jpg
+scripts/letter-review/*.html
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.HEIC
+*.JPG

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "typelab",
+      "runtimeExecutable": "/Users/ramaalsabban/Desktop/FinalVibeCoding/TypeLab/.tools/node/bin/node",
+      "runtimeArgs": ["node_modules/wrangler/bin/wrangler.js", "dev", "--port", "8787", "--persist-to", ".wrangler/qa-state"],
+      "port": 8787
+    }
+  ]
+}

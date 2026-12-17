@@ -1,0 +1,29 @@
+# Direct dependencies (pinned, Python 3.14, macOS arm64 wheels)
+pillow==13.0.0
+pillow_heif==1.9.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0
+rapidocr==3.10.1
+potracer==0.0.4
+pytest==9.2.0
+
+# Transitive (from pip freeze)
+certifi==2026.11.20
+charset-normalizer==3.5.3
+colorlog==6.12.0
+flatbuffers==26.12.11
+idna==3.22
+iniconfig==2.3.1
+omegaconf==2.4.0
+packaging==26.4
+pluggy==1.7.0
+protobuf==7.37.0
+pyclipper==1.4.0
+Pygments==2.21.0
+PyYAML==6.0.4
+requests==2.34.2
+shapely==2.2.0
+six==1.17.0
+tqdm==4.70.1
+urllib3==2.8.0
