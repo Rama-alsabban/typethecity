@@ -24,3 +24,4 @@ scripts/letter-review/*.html
 *.heic
 *.HEIC
 *.JPG
+scripts/.r2-pushed.txt
